@@ -38,9 +38,15 @@ A particularly interesting type of synchronization pattern is the chimera state,
 * __Y. Zhang__ and A. E. Motter, *Mechanism for strong chimeras*, [Phys. Rev. Lett. 126, 094101 (2021)](https://doi.org/10.1103/PhysRevLett.126.094101)
 * __Y. Zhang__, Z. G. Nicolaou, J. D. Hart, R. Roy, and A. E. Motter, *Critical switching in globally attractive chimeras*, [Phys. Rev. X 10, 011044 (2020)](https://doi.org/10.1103/PhysRevX.10.011044)
 
+## Temporal networks
+Do temporal networks have a fundamental advantage over static networks?
+* __Y. Zhang__ and S. H. Strogatz, *Designing temporal networks that synchronize under resource constraints*, [Nat. Commun. 12, 3273 (2021)](https://doi.org/10.1038/s41467-021-23446-9)
+
+Can time-varying connections be used as a control mechanism?
+* __Y. Zhang__, K. M. Rock, and S. P. Cornelius, *Tempological control of network dynamics*, [arXiv:2510.10926](https://arxiv.org/abs/2510.10926)
+
 ## Applications
-Many real-world systems can be modeled as coupled oscillators. I work with domain experts to advance our understanding of systems such as circadian clocks and pancreatic islets.
+I work with domain experts to advance our understanding of real-world systems such as circadian clocks and cell signaling.
 
 * Y. Huang, __Y. Zhang__, and R. Braun, *A minimal model of peripheral clocks reveals differential circadian re-entrainment in aging*, [Chaos 33, 093104 (2023)](https://doi.org/10.1063/5.0157524)
-* R. Delabays, G. De Pasquale, F. Dörfler, and __Y. Zhang__, *Hypergraph reconstruction from dynamics*, [Nat. Commun. 16, 2691 (2025)](https://doi.org/10.1038/s41467-025-57664-2)
 * B. H. Schlomann, W. S. DeWitt, __Y. Zhang__, and K. Shah, *Ignition criteria for trigger waves in cell signaling*, [PRX Life 4, 023003 (2026)](https://link.aps.org/doi/10.1103/z7hq-1gxg)

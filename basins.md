@@ -23,7 +23,9 @@ How do basin sizes scale?
 ## Fractal basins
 Can we learn complicated basins from data using machine learning?
 * __Y. Zhang__ and S. P. Cornelius, *Catch-22s of reservoir computing*, [Phys. Rev. Research 5, 033213 (2023)](https://doi.org/10.1103/PhysRevResearch.5.033213)
+
+Can a model trained on a single basin predict the others?
 * D. A. Norton, __Y. Zhang__, and M. Girvan, *Learning beyond experience: Generalizing to unseen state space with reservoir computing*, [Chaos 35, 103146 (2025)](https://doi.org/10.1063/5.0283421)
 
-Can intermingled basins give rise to non-exponential transition statistics?
+Can intermingled basins give rise to power-law switching between states?
 * __Y. Zhang__, Z. G. Nicolaou, J. D. Hart, R. Roy, and A. E. Motter, *Critical switching in globally attractive chimeras*, [Phys. Rev. X 10, 011044 (2020)](https://doi.org/10.1103/PhysRevX.10.011044)
